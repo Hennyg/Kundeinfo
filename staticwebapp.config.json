@@ -12,6 +12,7 @@
     { "route": "/admintemplates.html",   "allowedRoles": ["authenticated"] },
 
     { "route": "/kundesurvey.html", "allowedRoles": ["anonymous", "authenticated"] },
+    { "route": "/teamviewer.html",  "allowedRoles": ["anonymous", "authenticated"] },
     { "route": "/api/survey-start",  "allowedRoles": ["anonymous", "authenticated"] },
     { "route": "/api/survey-submit", "allowedRoles": ["anonymous", "authenticated"] },
     { "route": "/api/*", "allowedRoles": ["authenticated"] },
@@ -27,11 +28,8 @@
       "/assets/*", "/api/*", "/unicontadebitor.html", "/admin.html", "/adminedit.html",
       "/adminsurvey.html", "/adminoversigt.html", "/admincreate.html", "/adminprefill.html",
       "/adminquestiongroup.html", "/admintemplatebuilder.html", "/admintemplates.html",
-      "/kundesurvey.html", "/survey/*", "/.auth/*"
+      "/kundesurvey.html", "/teamviewer.html", "/survey/*", "/.auth/*"
     ]
   },
   "globalHeaders": { "Cache-Control": "no-store" }
 }
-
-
-
