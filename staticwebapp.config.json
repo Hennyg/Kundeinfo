@@ -25,7 +25,7 @@
   "navigationFallback": {
     "rewrite": "/index.html",
     "exclude": [
-      "/assets/*", "/api/*", "/unicontadebitor.html", "/admin.html", "/adminedit.html",
+      "/assets/*", "/images/*", "/api/*", "/unicontadebitor.html", "/admin.html", "/adminedit.html",
       "/adminsurvey.html", "/adminoversigt.html", "/admincreate.html", "/adminprefill.html",
       "/adminquestiongroup.html", "/admintemplatebuilder.html", "/admintemplates.html",
       "/kundesurvey.html", "/teamviewer.html", "/survey/*", "/.auth/*"
